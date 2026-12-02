@@ -25,8 +25,5 @@ php artisan migrate --seed
 php artisan serve
 ```
 
-## Authors
+## Author
 - **Ikram El-Hassouni** ([@ElhassIkram](https://github.com/ElhassIkram))
-- **Meriem Barakat** ([@Meriembarakatt](https://github.com/Meriembarakatt))
-
-Originally developed together in [Meriembarakatt/artisan](https://github.com/Meriembarakatt/artisan); the full commit history from that repository is preserved here.
