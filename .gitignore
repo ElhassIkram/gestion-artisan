@@ -16,3 +16,6 @@ yarn-error.log
 /.fleet
 /.idea
 /.vscode
+
+# Composer dependencies must never be committed or served from the web root
+/public/vendor
